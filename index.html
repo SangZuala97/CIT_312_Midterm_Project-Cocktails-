@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Cocktail Bar</title>
+  <link rel="icon" type="image/png" href="images/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  
+  
+  <nav id="main-nav">
+    <a href="index.html" class="nav-logo">
+      <i class="fa-solid fa-martini-glass-citrus"></i>
+      The Cocktail Bar
+    </a>
+
+    <button type="button" class="hamburger" id="hamburger-btn" aria-label="Toggle menu">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+    <ul>
+      <li><a href="index.html" class="nav-link active">Home</a></li>
+      <li><a href="cocktails.html" class="nav-link">Cocktails</a></li>
+      <li><a href="book.html" class="nav-link">Book a Table</a></li>
+    </ul>
+  </nav>
+
+
+  <section class="hero">
+    <h1 class="hero-title">Shake. Stir. Sip.</h1>
+    <p class="hero-tagline">Discover the world's finest classic cocktails, crafted with passion and served with style.</p>
+    <a href="cocktails.html" class="hero-btn">
+      <i class="fa-solid fa-martini-glass"></i> View Our Cocktails
+    </a>
+  </section>
+
+
+  <section class="about">
+    <div class="container">
+      <h2>Welcome to The Cocktail Bar</h2>
+      <p>
+        We celebrate the craft of the cocktail — from timeless classics to modern reinventions.
+        Every drink tells a story. Browse our curated menu of 10 iconic cocktails,
+        learn what makes each one special, and book a table to experience them in person.
+      </p>
+    </div>
+  </section>
+
+
+  <section class="featured">
+    <div class="container">
+      <h2>Featured Cocktails</h2>
+      <div class="featured-grid">
+
+
+        <div class="featured-card">
+          <img src="images/mojito.jpg" alt="Mojito cocktail" />
+          <div class="featured-card-body">
+            <h3></i> Mojito</h3>
+            <p>Rum · Fresh Mint · Lime · Soda Water</p>
+          </div>
+        </div>
+
+
+        <div class="featured-card">
+          <img src="images/negroni.jpg" alt="Negroni cocktail" />
+          <div class="featured-card-body">
+            <h3></i> Negroni</h3>
+            <p>Gin · Campari · Sweet Vermouth</p>
+          </div>
+        </div>
+
+
+        <div class="featured-card">
+          <img src="images/old-fashioned.jpg" alt="Old Fashioned cocktail" />
+          <div class="featured-card-body">
+            <h3></i> Old Fashioned</h3>
+            <p>Bourbon · Bitters · Sugar · Orange Peel</p>
+          </div>
+        </div>
+
+      </div>
+      <div class="featured-cta">
+        <a href="cocktails.html">
+          See All Cocktails <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+   <footer>
+    <p>
+      <i class="fa-solid fa-martini-glass-citrus"></i>
+      &copy; The Cocktail Bar &nbsp;|&nbsp;
+      <a href="index.html">Home</a>
+      <a href="cocktails.html">Cocktails</a>
+      <a href="book.html">Book a Table</a>
+    </p>
+  </footer>
+
+
+  <script>
+    const btn = document.getElementById('hamburger-btn');
+    const nav = document.getElementById('main-nav');
+    btn.addEventListener('click', function () {
+      nav.classList.toggle('open');
+    });
+  </script>
+
+</body>
+</html>

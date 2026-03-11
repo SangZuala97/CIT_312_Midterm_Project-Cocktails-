@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book a Table — The Cocktail Bar</title>
+  <link rel="icon" type="image/png" href="images/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <nav id="main-nav">
+    <a href="index.html" class="nav-logo">
+      <i class="fa-solid fa-martini-glass-citrus"></i>
+      The Cocktail Bar
+    </a>
+    <button type="button" class="hamburger" id="hamburger-btn" aria-label="Toggle menu">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+    <ul>
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="cocktails.html" class="nav-link">Cocktails</a></li>
+      <li><a href="book.html" class="nav-link active">Book a Table</a></li>
+    </ul>
+  </nav>
+
+  <section class="book-hero">
+    <h1><i class="fa-solid fa-calendar-check"></i> Book a Table</h1>
+    <p>Reserve your spot and let us craft the perfect evening for you.</p>
+  </section>
+
+
+  <section class="book-section">
+    <div class="container">
+      <h2>Make a Reservation</h2>
+      <p class="book-intro">
+        Fill in the details below and we'll confirm your booking within 24 hours.
+      </p>
+
+      <div class="reservation-form">
+        <div class="form-grid">
+
+
+          <div class="form-group">
+            <label for="first-name">
+              <i class="fa-solid fa-user"></i> First Name *
+            </label>
+            <input
+              type="text"
+              id="first-name"
+              name="first-name"
+              placeholder="e.g. James"
+              required
+            />
+          </div>
+
+
+          <div class="form-group">
+            <label for="last-name">
+              <i class="fa-solid fa-user"></i> Last Name *
+            </label>
+            <input
+              type="text"
+              id="last-name"
+              name="last-name"
+              placeholder="e.g. Bond"
+              required
+            />
+          </div>
+
+
+          <div class="form-group">
+            <label for="email">
+              <i class="fa-solid fa-envelope"></i> Email Address *
+            </label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="e.g. james@example.com"
+              required
+            />
+          </div>
+
+
+          <div class="form-group">
+            <label for="res-date">
+              <i class="fa-solid fa-calendar"></i> Reservation Date *
+            </label>
+            <input
+              type="date"
+              id="res-date"
+              name="res-date"
+              required
+            />
+          </div>
+
+
+          <div class="form-group">
+            <label for="party-size">
+              <i class="fa-solid fa-users"></i> Party Size *
+            </label>
+            <input
+              type="number"
+              id="party-size"
+              name="party-size"
+              min="1"
+              max="20"
+              placeholder="e.g. 2"
+              required
+            />
+          </div>
+
+
+          <div class="form-group">
+            <label for="preference">
+              <i class="fa-solid fa-martini-glass-citrus"></i> Cocktail Preference
+            </label>
+            <select id="preference" name="preference">
+              <option value="" disabled selected>Select a style...</option>
+              <option value="classic">Classic Cocktails</option>
+              <option value="tropical">Tropical &amp; Fruity</option>
+              <option value="whiskey">Whiskey &amp; Bourbon</option>
+              <option value="gin">Gin-Based</option>
+              <option value="mocktail">Non-Alcoholic Mocktails</option>
+            </select>
+          </div>
+
+
+          <div class="form-group full-width">
+            <label for="requests">
+              <i class="fa-solid fa-comment"></i> Special Requests
+            </label>
+            <textarea
+              id="requests"
+              name="requests"
+              placeholder="Dietary requirements, special occasions, seating preferences..."
+            ></textarea>
+          </div>
+
+        </div>
+        
+
+
+        <div class="form-submit">
+          <button type="submit">
+            <i class="fa-solid fa-check"></i> Reserve My Table
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>
+      <i class="fa-solid fa-martini-glass-citrus"></i>
+      &copy; The Cocktail Bar &nbsp;|&nbsp;
+      <a href="index.html">Home</a>
+      <a href="cocktails.html">Cocktails</a>
+      <a href="book.html">Book a Table</a>
+    </p>
+  </footer>
+
+  <script>
+    const btn = document.getElementById('hamburger-btn');
+    const nav = document.getElementById('main-nav');
+    btn.addEventListener('click', function () {
+      nav.classList.toggle('open');
+    });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cocktails — The Cocktail Bar</title>
+  <link rel="icon" type="image/png" href="images/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <nav id="main-nav">
+    <a href="index.html" class="nav-logo">
+      <i class="fa-solid fa-martini-glass-citrus"></i>
+      The Cocktail Bar
+    </a>
+    <button type="button" class="hamburger" id="hamburger-btn" aria-label="Toggle menu">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+    <ul>
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="cocktails.html" class="nav-link active">Cocktails</a></li>
+      <li><a href="book.html" class="nav-link">Book a Table</a></li>
+    </ul>
+  </nav>
+
+  <section class="cocktails-hero">
+    <h1><i class="fa-solid fa-martini-glass-citrus"></i> Our Cocktails</h1>
+    <p>Hover over any card to discover the story behind each drink.</p>
+  </section>
+
+  <section class="cocktails-section">
+    <div class="container">
+      <h2>10 Classic Cocktails</h2>
+      <div class="cocktail-grid">
+
+        <div class="flip-card featured">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <img src="images/mojito.jpg" alt="Mojito" />
+              <div class="card-front-body">
+                <h3>Mojito</h3>
+                <p>Cuba's most beloved refresher</p>
+                <span class="card-category">Highball</span>
+              </div>
+            </div>
+            <div class="flip-card-back">
+              <h3>Mojito</h3>
+              <p>Highball</p>
+              <ul class="ingredients-list">
+                <li>White Rum — 50ml</li>
+                <li>Fresh Lime Juice — 25ml</li>
+                <li>Sugar Syrup — 15ml</li>
+                <li>Fresh Mint Leaves</li>
+                <li>Soda Water — Top up</li>
+              </ul>
+              <div class="card-meta">
+                <span><i class="fa-solid fa-map-marker-alt"></i> Origin: Cuba</span>
+                <span><i class="fa-solid fa-wine-glass"></i> Base: White Rum</span>
+              </div>
+              <div class="difficulty">
+                <i class="fa-solid fa-star"></i> Easy
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card featured">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <img src="images/negroni.jpg" alt="Negroni" />
+              <div class="card-front-body">
+                <h3>Negroni</h3>
+                <p>Italy's perfectly balanced classic</p>
+                <span class="card-category">Stirred</span>
+              </div>
+            </div>
+            <div class="flip-card-back">
+              <h3>Negroni</h3>
+              <p>Stirred</p>
+              <ul class="ingredients-list">
+                <li>Gin — 30ml</li>
+                <li>Sweet Vermouth — 30ml</li>
+                <li>Campari — 30ml</li>
+                <li>Orange Peel (garnish)</li>
+              </ul>
+              <div class="card-meta">
+                <span><i class="fa-solid fa-map-marker-alt"></i> Origin: Italy</span>
+                <span><i class="fa-solid fa-wine-glass"></i> Base: Gin</span>
+              </div>
+              <div class="difficulty">
+                <i class="fa-solid fa-star"></i> Easy
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <img src="images/old-fashioned.jpg" alt="Old Fashioned" />
+              <div class="card-front-body">
+                <h3>Old Fashioned</h3>
+                <p>The original cocktail</p>
+                <span class="card-category">Stirred</span>
+              </div>
+            </div>
+            <div class="flip-card-back">
+              <h3>Old Fashioned</h3>
+              <p>Stirred</p>
+              <ul class="ingredients-list">
+                <li>Bourbon — 60ml</li>
+                <li>Angostura Bitters — 2 dashes</li>
+                <li>Sugar Cube — 1</li>
+                <li>Water — splash</li>
+                <li>Orange Peel (garnish)</li>
+              </ul>
+              <div class="card-meta">
+                <span><i class="fa-solid fa-map-marker-alt"></i> Origin: USA</span>
+                <span><i class="fa-solid fa-wine-glass"></i> Base: Bourbon</span>
+              </div>
+              <div class="difficulty">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i> Medium
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <img src="images/margarita.jpg" alt="Margarita" />
+              <div class="card-front-body">
+                <h3>Margarita</h3>
+                <p>Mexico's timeless sour</p>
+                <span class="card-category">Sour</span>
+              </div>
+            </div>
+            <div class="flip-card-back">
+              <h3>Margarita</h3>
+              <p>Sour</p>
+              <ul class="ingredients-list">
+                <li>Tequila — 50ml</li>
+                <li>Triple Sec — 25ml</li>
+                <li>Fresh Lime Juice — 25ml</li>
+                <li>Salt rim (optional)</li>
+              </ul>
+              <div class="card-meta">
+                <span><i class="fa-solid fa-map-marker-alt"></i> Origin: Mexico</span>
+                <span><i class="fa-solid fa-wine-glass"></i> Base: Tequila</span>
+              </div>
+              <div class="difficulty">
+                <i class="fa-solid fa-star"></i> Easy
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <img src="images/daiquiri.jpg" alt="Daiquiri" />
+              <div class="card-front-body">
+                <h3>Daiquiri</h3>
+                <p>Simple, sharp, and sublime</p>
+                <span class="card-category">Sour</span>
+              </div>
+            </div>
+            <div class="flip-card-back">
+              <h3>Daiquiri</h3>
+              <p>Sour</p>
+              <ul class="ingredients-list">
+                <li>White Rum — 60ml</li>
+                <li>Fresh Lime Juice — 30ml</li>
+                <li>Simple Syrup — 15ml</li>
+              </ul>
+              <div class="card-meta">
+                <span><i class="fa-solid fa-map-marker-alt"></i> Origin: Cuba</span>
+                <span><i class="fa-solid fa-wine-glass"></i> Base: White Rum</span>
+              </div>
+              <div class="difficulty">
+                <i class="fa-solid fa-star"></i> Easy
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <img src="images/manhattan.jpg" alt="Manhattan" />
+              <div class="card-front-body">
+                <h3>Manhattan</h3>
+                <p>New York's finest in a glass</p>
+                <span class="card-category">Stirred</span>
+              </div>
+            </div>
+            <div class="flip-card-back">
+              <h3>Manhattan</h3>
+              <p>Stirred</p>
+              <ul class="ingredients-list">
+                <li>Rye Whiskey — 60ml</li>
+                <li>Sweet Vermouth — 30ml</li>
+                <li>Angostura Bitters — 2 dashes</li>
+                <li>Maraschino Cherry (garnish)</li>
+              </ul>
+              <div class="card-meta">
+                <span><i class="fa-solid fa-map-marker-alt"></i> Origin: USA</span>
+                <span><i class="fa-solid fa-wine-glass"></i> Base: Rye Whiskey</span>
+              </div>
+              <div class="difficulty">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i> Medium
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <img src="images/cosmopolitan.jpg" alt="Cosmopolitan" />
+              <div class="card-front-body">
+                <h3>Cosmopolitan</h3>
+                <p>The iconic pink classic</p>
+                <span class="card-category">Sour</span>
+              </div>
+            </div>
+            <div class="flip-card-back">
+              <h3>Cosmopolitan</h3>
+              <p>Sour</p>
+              <ul class="ingredients-list">
+                <li>Vodka — 40ml</li>
+                <li>Triple Sec — 15ml</li>
+                <li>Cranberry Juice — 30ml</li>
+                <li>Fresh Lime Juice — 15ml</li>
+              </ul>
+              <div class="card-meta">
+                <span><i class="fa-solid fa-map-marker-alt"></i> Origin: USA</span>
+                <span><i class="fa-solid fa-wine-glass"></i> Base: Vodka</span>
+              </div>
+              <div class="difficulty">
+                <i class="fa-solid fa-star"></i> Easy
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <img src="images/pina-colada.jpg" alt="Pina Colada" />
+              <div class="card-front-body">
+                <h3>Piña Colada</h3>
+                <p>The taste of the tropics</p>
+                <span class="card-category">Tropical</span>
+              </div>
+            </div>
+            <div class="flip-card-back">
+              <h3>Piña Colada</h3>
+              <p>Tropical</p>
+              <ul class="ingredients-list">
+                <li>White Rum — 50ml</li>
+                <li>Coconut Cream — 30ml</li>
+                <li>Pineapple Juice — 90ml</li>
+                <li>Pineapple slice (garnish)</li>
+              </ul>
+              <div class="card-meta">
+                <span><i class="fa-solid fa-map-marker-alt"></i> Origin: Puerto Rico</span>
+                <span><i class="fa-solid fa-wine-glass"></i> Base: White Rum</span>
+              </div>
+              <div class="difficulty">
+                <i class="fa-solid fa-star"></i> Easy
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="flip-card">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <img src="images/aperol-spritz.jpg" alt="Aperol Spritz" />
+              <div class="card-front-body">
+                <h3>Aperol Spritz</h3>
+                <p>Summer in a glass</p>
+                <span class="card-category">Spritz</span>
+              </div>
+            </div>
+            <div class="flip-card-back">
+              <h3>Aperol Spritz</h3>
+              <p>Spritz</p>
+              <ul class="ingredients-list">
+                <li>Aperol — 60ml</li>
+                <li>Prosecco — 90ml</li>
+                <li>Soda Water — splash</li>
+                <li>Orange slice (garnish)</li>
+              </ul>
+              <div class="card-meta">
+                <span><i class="fa-solid fa-map-marker-alt"></i> Origin: Italy</span>
+                <span><i class="fa-solid fa-wine-glass"></i> Base: Aperol</span>
+              </div>
+              <div class="difficulty">
+                <i class="fa-solid fa-star"></i> Easy
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="flip-card">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <img src="images/moscow-mule.jpg" alt="Moscow Mule" />
+              <div class="card-front-body">
+                <h3>Moscow Mule</h3>
+                <p>Served in its signature copper mug</p>
+                <span class="card-category">Highball</span>
+              </div>
+            </div>
+            <div class="flip-card-back">
+              <h3>Moscow Mule</h3>
+              <p>Highball</p>
+              <ul class="ingredients-list">
+                <li>Vodka — 50ml</li>
+                <li>Ginger Beer — 120ml</li>
+                <li>Fresh Lime Juice — 15ml</li>
+                <li>Lime wedge & mint (garnish)</li>
+              </ul>
+              <div class="card-meta">
+                <span><i class="fa-solid fa-map-marker-alt"></i> Origin: USA</span>
+                <span><i class="fa-solid fa-wine-glass"></i> Base: Vodka</span>
+              </div>
+              <div class="difficulty">
+                <i class="fa-solid fa-star"></i> Easy
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>
+      <i class="fa-solid fa-martini-glass-citrus"></i>
+      &copy; The Cocktail Bar &nbsp;|&nbsp;
+      <a href="index.html">Home</a>
+      <a href="cocktails.html">Cocktails</a>
+      <a href="book.html">Book a Table</a>
+    </p>
+  </footer>
+
+  <script>
+    const btn = document.getElementById('hamburger-btn');
+    const nav = document.getElementById('main-nav');
+    btn.addEventListener('click', function () {
+      nav.classList.toggle('open');
+    });
+  </script>
+
+</body>
+</html>

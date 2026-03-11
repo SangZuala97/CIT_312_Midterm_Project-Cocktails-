@@ -1,0 +1,130 @@
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-height: 90vh;
+  padding: @spacing-xl @spacing-lg;
+  position: relative;
+
+  .hero-title {
+    font-size: clamp(2.5rem, 6vw, 5rem);
+    color: @gold;
+    margin-bottom: @spacing-sm;
+    letter-spacing: 2px;
+  }
+
+  .hero-tagline {
+    font-size: @font-size-lg;
+    color: @off-white;
+    margin-bottom: @spacing-lg;
+    max-width: 520px;
+    opacity: 0.9;
+  }
+
+  .hero-btn {
+    .button-style(@gold, @primary-dark);
+    font-size: @font-size-lg;
+    padding: 0.9rem 2.5rem;
+  }
+}
+
+.about {
+  background-color: @primary-dark;
+  text-align: center;
+
+  h2 { .section-title-style(); }
+
+  p {
+    max-width: 680px;
+    margin: 0 auto;
+    color: @off-white;
+    font-size: @font-size-lg;
+    opacity: 0.85;
+  }
+}
+
+.featured {
+  background-color: @black;
+
+  h2 { .section-title-style(); }
+
+  h2::before {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: @gold;
+    margin: 0 auto 0.5rem;
+  }
+
+  .featured-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: @card-gap;
+    margin-top: @spacing-lg;
+  }
+
+  .featured-card {
+    background-color: @card-bg;
+    border-radius: @border-radius;
+    width: 300px;
+    overflow: hidden;
+    .card-shadow();
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+    &:hover {
+      transform: translateY(-6px);
+      .card-shadow-hover();
+    }
+
+    img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .featured-card-body {
+      padding: 1rem;
+
+      p {
+        font-size: @font-size-sm;
+        color: @text-muted;
+        margin-top: 0.25rem;
+      }
+
+      h3 {
+        color: @gold;
+        font-size: 1.1rem;
+      }
+    }
+  }
+
+  .featured-card:nth-child(even) {
+    border-top: 2px solid @gold;
+  }
+
+  .featured-cta {
+    text-align: center;
+    margin-top: @spacing-lg;
+    a { .button-style(@gold, @primary-dark); }
+  }
+}
+
+@media (max-width: @bp-tablet) {
+  .hero {
+    min-height: 70vh;
+    background-size: cover;
+  }
+  .featured .featured-card {
+    width: 100%;
+    max-width: 360px;
+  }
+}
+
+@media (max-width: @bp-mobile) {
+  .hero .hero-title { font-size: 2rem; }
+  .hero .hero-tagline { font-size: @font-size-base; }
+}
